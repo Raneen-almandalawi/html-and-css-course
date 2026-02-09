@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raneen's Movie Theater Project</title>
+
+    <!-- Bootstrap CSS -->
+    <link 
+        rel="stylesheet" 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    >
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .navbar-custom {
+            background-color: #1a1a1a;
+        }
+        .navbar-custom .nav-link, 
+        .navbar-custom .navbar-brand {
+            color: #f8f9fa;
+        }
+        .jumbotron {
+            background: linear-gradient(to right, #4b79a1, #283e51);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <a class="navbar-brand" href="#">Raneen's Theater</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon" style="color:white;">☰</span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+
+            <!-- Bookmark Links -->
+            <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#showtimes">Showtimes</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#deals">Deals</a>
+            </li>
+
+        </ul>
+    </div>
+</nav>
+
+<!-- SPACING FOR FIXED NAV -->
+<div style="margin-top: 80px;"></div>
+
+<!-- JUMBOTRON -->
+<div class="jumbotron text-center">
+    <h1 class="display-4">Welcome to Raneen's Movie Theater</h1>
+    <p class="lead">Your one‑stop destination for the latest blockbuster films.</p>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="container my-5">
+    <h2>About</h2>
+    <p>
+        This website was created by Raneen as part of a Bootstrap project. It showcases movie showtimes,
+        Bootstrap cards, badges, and navigation bookmarks.
+    </p>
+</section>
+
+<!-- SHOWTIMES SECTION -->
+<section id="showtimes" class="container my-5">
+    <h2>Showtimes</h2>
+
+    <!-- CARD DECK -->
+    <div class="card-deck mt-4">
+
+        <!-- MOVIE 1 -->
+        <div class="card">
+            <img 
+                src="https://m.media-amazon.com/images/M/MV5BMTcwMjcxYTQtYjJlOS00YTE1LWIyZGYtOGRlOTBlMWZmYTliXkEyXkFqcGc@._V1_.jpg" 
+                class="card-img-top" 
+                alt="Kong Skull Island"
+            >
+            <div class="card-body">
+                <h5 class="card-title">Kong: Skull Island</h5>
+                <p class="card-text">
+                    A team of explorers ventures deep into an uncharted island in the Pacific,
+                    unaware that they are crossing into the domain of the mighty Kong.
+                </p>
+
+                <!-- INFO PILL BADGES -->
+                <span class="badge badge-pill badge-info">12:00 p.m.</span>
+                <span class="badge badge-pill badge-info">1:30 p.m.</span>
+                <span class="badge badge-pill badge-info">3:00 p.m.</span>
+                <span class="badge badge-pill badge-info">5:30 p.m.</span>
+                <span class="badge badge-pill badge-info">7:00 p.m.</span>
+                <span class="badge badge-pill badge-info">9:30 p.m.</span>
+            </div>
+        </div>
+
+        <!-- MOVIE 2 -->
+        <div class="card">
+            <img 
+                src="https://m.media-amazon.com/images/M/MV5BNzBkNjdjZTctNjdhOS00NmIyLTlkNjQtY2EwNGMwYmZjNTIxXkEyXkFqcGc@._V1_.jpg" 
+                class="card-img-top" 
+                alt="Ghost in the Shell"
+            >
+            <div class="card-body">
+                <h5 class="card-title">Ghost in the Shell</h5>
+                <p class="card-text">
+                    In the near future, Major Mira Killian becomes the first of her kind:
+                    a human saved from a crash and cyber‑enhanced to be a perfect soldier.
+                </p>
+
+                <!-- INFO PILL BADGES -->
+                <span class="badge badge-pill badge-info">12:00 p.m.</span>
+                <span class="badge badge-pill badge-info">1:30 p.m.</span>
+                <span class="badge badge-pill badge-info">3:00 p.m.</span>
+                <span class="badge badge-pill badge-info">5:30 p.m.</span>
+                <span class="badge badge-pill badge-info">7:00 p.m.</span>
+                <span class="badge badge-pill badge-info">9:30 p.m.</span>
+            </div>
+        </div>
+
+        <!-- MOVIE 3 -->
+        <div class="card">
+            <img 
+                src="https://lumiere-a.akamaihd.net/v1/images/p_beautyandthebeast_19752_32e65c36.jpeg" 
+                class="card-img-top" 
+                alt="Beauty and the Beast"
+            >
+            <div class="card-body">
+                <h5 class="card-title">Beauty and the Beast</h5>
+                <p class="card-text">
+                    A young woman named Belle is taken prisoner by a beast in his enchanted castle,
+                    discovering that love can break even the darkest curse.
+                </p>
+
+                <!-- INFO PILL BADGES -->
+                <span class="badge badge-pill badge-info">12:00 p.m.</span>
+                <span class="badge badge-pill badge-info">1:30 p.m.</span>
+                <span class="badge badge-pill badge-info">3:00 p.m.</span>
+                <span class="badge badge-pill badge-info">5:30 p.m.</span>
+                <span class="badge badge-pill badge-info">7:00 p.m.</span>
+                <span class="badge badge-pill badge-info">9:30 p.m.</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- DEALS SECTION -->
+<section id="deals" class="container my-5">
+    <h2>Deals</h2>
+    <p>
+        Check back soon for student discounts, popcorn specials, and more.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4 bg-dark text-light">
+    © 2024 Raneen — Bootstrap Movie Project
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
