@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raneen | Portfolio</title>
+
+    <style>
+        /* GENERAL */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #222;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .navbar a:hover {
+            color: #ffdd57;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding-top: 120px;
+            text-align: center;
+            color: white;
+        }
+
+        /* IMAGE WITH FILTER + ROUNDED EDGES */
+        .profile-img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 25px;
+            filter: brightness(0.8) saturate(1.5);
+        }
+
+        /* TABLE */
+        table {
+            width: 60%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #ffdd57;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border: 2px solid black;
+        }
+
+        /* TEXT OVER IMAGE */
+        .text-over-image {
+            position: relative;
+            text-align: center;
+        }
+
+        .text-over-image img {
+            width: 100%;
+        }
+
+        .overlay-text {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* TWO COLUMNS */
+        .two-columns {
+            display: flex;
+            padding: 20px;
+        }
+
+        .column {
+            width: 50%;
+            height: 200px;
+            padding: 20px;
+            color: white;
+        }
+
+        .left {
+            background: #6a11cb;
+        }
+
+        .right {
+            background: #2575fc;
+        }
+
+        /* PARAGRAPH HOVER EFFECT */
+        .hover-me {
+            text-align: center;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .hover-me:hover {
+            color: #222;
+            font-size: 24px;
+        }
+
+        /* IMAGE OVERLAY FADE */
+        .container {
+            position: relative;
+            width: 400px;
+            margin: 20px auto;
+        }
+
+        .fade-img {
+            width: 100%;
+            display: block;
+        }
+
+        .fade-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0);
+            color: white;
+            font-size: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.4s;
+        }
+
+        .container:hover .fade-overlay {
+            background: rgba(0,0,0,0.6);
+        }
+
+        /* VIDEO OVERLAY */
+        .video-overlay-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .video-bg {
+            width: 100%;
+        }
+
+        .video-text {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            font-weight: bold;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- FIXED NAVBAR -->
+<nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <h1>Welcome to Raneen’s Portfolio</h1>
+    <p>Colorful. Creative. Unique.</p>
+</section>
+
+<!-- CENTERED IMAGE WITH FILTER + ROUNDED EDGES -->
+<section class="image-section">
+    <h2 style="text-align:center;">My Photo</h2>
+    <img src="https://cdn.pixabay.com/photo/2026/01/12/08/45/spring-10063884_1280.jpg" class="profile-img">
+</section>
+
+<!-- TABLE SECTION -->
+<section class="table-section">
+    <h2 style="text-align:center;">My Favorite Things</h2>
+
+    <table>
+        <tr>
+            <th>Category</th>
+            <th>Favorite</th>
+        </tr>
+        <tr>
+            <td>Food</td>
+            <td>Pasta</td>
+        </tr>
+        <tr>
+            <td>Color</td>
+            <td>Blue</td>
+        </tr>
+        <tr>
+            <td>Hobby</td>
+            <td>Drawing</td>
+        </tr>
+    </table>
+</section>
+
+<!-- TEXT OVER IMAGE -->
+<section class="text-over-image">
+    <img src="https://cdn.pixabay.com/photo/2026/01/12/08/45/spring-10063884_1280.jpg" alt="">
+    <h2 class="overlay-text">Creativity Starts Here</h2>
+</section>
+
+<!-- TWO COLUMN LAYOUT -->
+<section class="two-columns">
+    <div class="column left">
+        <h3>About Me</h3>
+        <p>
+            My name is Raneen and I love creating colorful digital projects.
+        </p>
+    </div>
+
+    <div class="column right">
+        <h3>My Goals</h3>
+        <p>
+            I want to learn more about coding, design, and technology.
+        </p>
+    </div>
+</section>
+
+<!-- PARAGRAPH HOVER EFFECT -->
+<section class="hover-text">
+    <p class="hover-me">Hover over this paragraph to see the effect!</p>
+</section>
+
+<!-- IMAGE OVERLAY FADE -->
+<section class="overlay-fade">
+    <div class="container">
+        <img src="https://cdn.pixabay.com/photo/2026/01/12/08/45/spring-10063884_1280.jpg" class="fade-img">
+        <div class="fade-overlay">Cool Fade Effect</div>
+    </div>
+</section>
+
+<!-- AUTOPLAY VIDEO -->
+<section class="video-section" style="text-align:center;">
+    <h2>My Video</h2>
+    <video autoplay muted loop width="500">
+        <source src="https://cdn.pixabay.com/video/2026/01/23/329674_large.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- VIDEO WITH TEXT OVERLAY -->
+<section class="video-overlay-container">
+    <video autoplay muted loop class="video-bg">
+        <source src="https://cdn.pixabay.com/video/2026/01/23/329674_large.mp4" type="video/mp4">
+    </video>
+    <h2 class="video-text">Welcome to My World</h2>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2024 Raneen | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
